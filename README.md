@@ -1,3 +1,3 @@
 # tessl-test
 
-A test repository for trying out Tessl's software factory.
+A personal sandbox repository for testing automated PR workflows.
